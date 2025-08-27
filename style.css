@@ -402,3 +402,48 @@ h4 {
     padding: 0.5rem 3rem;
     border-radius: 10px;
 }
+
+.about{
+    max-width: 1200px;
+    margin: 5rem auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 0.1fr;
+    grid-template-rows: 500px;
+    gap: 4rem;
+    padding: 4rem 2rem;
+    line-height: 3rem;
+}
+.story{
+    padding: 2rem 1rem;
+}
+.story h1{
+    font-size: 4rem;
+    margin-bottom: 4rem;
+    color: var(--color-text-primary);
+
+}
+.story p{
+    font-size: 1.8rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 4rem;
+    max-width: 500px;
+}
+.story button{
+    padding: 1rem 2rem;
+    border: 2px solid var(--color-border-focus);
+    border-radius: 3rem;
+    background-color: var(--color-bg-primary);
+    font-size: 2rem;
+    color: var(--color-border-focus);
+    font-weight: 600;
+    cursor: pointer;
+}
+.about-image{
+    background-image: url('./public/artistic-4.jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 2rem;
+    overflow: hidden;
+}
