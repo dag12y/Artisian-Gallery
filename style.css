@@ -33,3 +33,76 @@
     --color-shadow: rgba(0, 0, 0, 0.1);
     --color-shadow-dark: rgba(0, 0, 0, 0.15);
 }
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-size: 62.5%;
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+    font-size: 1.6rem;
+    color: var(--color-primary);
+    overflow-x: hidden;
+}
+
+.div-1 {
+    position: absolute;
+}
+
+
+
+
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Plafair Display", serif;
+    font-weight: 700;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--color-overlay-light);
+    z-index: 1000;
+    padding: 1rem 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-logo h2 {
+    font-size: 2.4rem;
+    color: var(--color-text-primary)
+}
+
+.nav-menu {
+    display: flex;
+
+    gap: 2rem;
+    list-style: none;
+    justify-self: center;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: var(--color-text-primary);
+    font-weight: 500;
+}
