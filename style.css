@@ -106,3 +106,95 @@ h4 {
     color: var(--color-text-primary);
     font-weight: 500;
 }
+
+.hero {
+    min-height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 2rem;
+    align-items: center;
+    background: var(--color-bg-hero);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 600px;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 5.6rem;
+    margin-bottom: 1rem;
+    color: var(--color-text-primary);
+}
+
+.hero-content p {
+    font-size: 1.9rem;
+    margin-bottom: 2rem;
+    color: var(--color-text-secondary);
+}
+
+.cta-button {
+    background: var(--color-bg-button);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.8rem;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+
+.hero-visual {
+    position: relative;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.floating-card {
+    position: absolute;
+    width: 20rem;
+    height: 25rem;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.card-1 {
+    top: 20%;
+    left: 10%;
+}
+
+.card-2 {
+    top: 40%;
+    right: 20%;
+}
+
+.card-3 {
+    bottom: 20%;
+    left: 30%;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-1 .card-image {
+    background-image: url("public/artistic-1.jpg");
+}
+
+.card-2 .card-image {
+    background-image: url("public//artistic-2.jpg");
+}
+
+.card-3 .card-image {
+    background-image: url("public//artistic-3.jpg");
+}
