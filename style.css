@@ -57,10 +57,6 @@ body {
     position: absolute;
 }
 
-
-
-
-
 h1,
 h2,
 h3,
@@ -95,7 +91,7 @@ h4 {
 
 .nav-menu {
     display: flex;
-
+    
     gap: 2rem;
     list-style: none;
     justify-self: center;
@@ -114,9 +110,9 @@ h4 {
     grid-template-columns: 1fr 1fr;
     padding: 0 2rem;
     align-items: center;
-    background: var(--color-bg-hero);
     position: relative;
     overflow: hidden;
+    background: var(--color-bg-hero);
 }
 
 .hero-content {
@@ -347,7 +343,7 @@ h4 {
 .artist-grid{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    grid-template-rows: 350px;
+    grid-template-rows: 400px;
     gap: 2rem;
     
 }
@@ -357,10 +353,11 @@ h4 {
     border-radius: 15px;
     overflow: hidden;
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    background-color: var(--color-bg-primary);
 }
 .artist-image{
     width: 100%;
-    height: 200px;
+    height: 250px;
     background-size: cover;
     background-position: center;
     overflow: hidden;
@@ -446,4 +443,82 @@ h4 {
     height: 100%;
     border-radius: 2rem;
     overflow: hidden;
+}
+
+.contact{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 6rem 2rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 400px;
+    gap: 6rem;
+}
+.contact-info{
+    width: 100%;
+    height: 100%;
+    color: var(--color-text-primary);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3,1fr);
+
+}
+.contact-info h1{
+    font-size: 4rem;
+    margin-bottom: 2rem;
+}
+.part{
+    padding: 1rem 2rem;
+}
+.part  h3{
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+}
+.part p{
+    font-size: 1.8rem;
+    color: var(--color-text-secondary);
+    margin-left: 3rem;
+}
+
+form{
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    background-color: var(--color-bg-primary);
+    border-radius: 2rem;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 4rem;
+    gap: 2rem;
+}
+form h2{
+    color: var(--color-text-primary);
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+form input{
+    border-radius: 1rem;
+    outline: none;
+    border: 2px solid var(--color-border);
+    padding: 1rem 2rem;
+    font-size: 1.6rem;
+}
+
+form textarea{
+    height: 100px;
+    border-radius: 1rem;
+    padding: 1rem 2rem;
+    outline: none;
+    border: 2px solid var(--color-border);
+}
+
+form button{
+    padding: 1rem;
+    font-size: 1.8rem;
+    border-radius: 2rem;
+    background:var(--color-bg-button);
+    border: none;
+    outline: none;
+    color: var(--color-text-white);
+    cursor: pointer;
 }
