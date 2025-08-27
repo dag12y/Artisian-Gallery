@@ -1,0 +1,35 @@
+:root {
+    /* Color Palette */
+    --color-primary: #667eea;
+    --color-primary-dark: #5a6fd8;
+    --color-secondary: #764ba2;
+    --color-secondary-dark: #6a4190;
+    --color-accent: #4ecdc4;
+    --color-accent-light: #38f9d7;
+
+    /* Text Colors */
+    --color-text-primary: #333;
+    --color-text-secondary: #667;
+    --color-text-light: #ccc;
+    --color-text-white: #fff;
+
+    /* Background Colors */
+    --color-bg-primary: #fff;
+    --color-bg-secondary: #f8f9fa;
+    --color-bg-dark: #333;
+    --color-bg-hero: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    --color-bg-button: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --color-bg-button-hover: linear-gradient(135deg, #5a6fd8 0%, #6a4190 100%);
+
+    /* Overlay Colors */
+    --color-overlay: rgba(0, 0, 0, 0.8);
+    --color-overlay-light: rgba(255, 255, 255, 0.95);
+
+    /* Border Colors */
+    --color-border: #e9ecef;
+    --color-border-focus: #667eea;
+
+    /* Shadow Colors */
+    --color-shadow: rgba(0, 0, 0, 0.1);
+    --color-shadow-dark: rgba(0, 0, 0, 0.15);
+}
