@@ -467,6 +467,11 @@ h4 {
     font-size: 4rem;
     margin-bottom: 2rem;
 }
+.part i {
+    color: var(--color-border-focus);
+    margin-right: 2rem;
+}
+
 .part{
     padding: 1rem 2rem;
 }
@@ -491,11 +496,16 @@ form{
     padding: 2rem 4rem;
     gap: 2rem;
 }
+
+
 form h2{
     color: var(--color-text-primary);
     font-size: 4rem;
     margin-bottom: 1rem;
 }
+
+
+
 form input{
     border-radius: 1rem;
     outline: none;
@@ -521,4 +531,57 @@ form button{
     outline: none;
     color: var(--color-text-white);
     cursor: pointer;
+}
+
+.footer{
+    width: 100%;
+    background-color: var(--color-bg-dark);
+    padding: 2rem 4rem;
+    color: var(--color-text-light);
+}
+.footer-grid{
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 7rem;
+}
+.footer h2{
+    font-size: 2rem;
+    margin-bottom: 2rem;
+
+}
+.social-media h2{
+    margin-left: 2.4rem;
+}
+.social-media p{
+    margin-bottom: 2rem;
+}
+.social-media .icons{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+
+.footer ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    height: 150px;
+    justify-content: space-around;
+
+}
+.footer ul li a{
+    text-decoration: none;
+    color: var(--color-text-light);
+}
+
+.footer hr{
+    margin-top: 2rem;
+    border: 1px solid var(--color-text-secondary);
+    margin-bottom: 2rem;
+}
+.footer p{
+   text-align: center;
 }
