@@ -198,3 +198,123 @@ h4 {
 .card-3 .card-image {
     background-image: url("public//artistic-3.jpg");
 }
+
+.gallery-section {
+    padding: 6rem 2rem;
+}
+
+.gallery-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(3, 300px);
+    gap: 2rem;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.large {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.tall {
+    grid-row: span 2;
+}
+
+
+.artwork {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.artwork-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+.artwork-1 {
+    background-image: url("public/artistic-1.jpg");
+}
+
+.artwork-2 {
+    background-image: url("public/artistic-2.jpg");
+}
+
+.artwork-3 {
+    background-image: url("public/artistic-3.jpg");
+}
+
+.artwork-4 {
+    background-image: url("public/artistic-4.jpg");
+}
+
+.artwork-5 {
+    background-image: url("public/artistic-5.jpg");
+}
+
+.artwork-6 {
+    background-image: url("public/artistic-6.jpg");
+}
+
+
+
+.artwork-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    color: white;
+    padding: 2rem 1.5rem 1.5rem;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+
+}
+
+.artwork-info h3 {
+    font-size: 1.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.artwork-info p {
+    font-size: 1.4rem;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+}
+
+
+.price {
+    font-weight: 600;
+    font-size: 1.8rem;
+    color: var(--color-secondary-dark)
+}
+
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 0 2rem;
+    color: #333;
+}
+
+.section-header h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+
+}
+
+.section-header p {
+    font-size: 1.8rem;
+    color: var(--color-text-secondary);
+    max-width: 600px;
+    margin: 0 auto;
+}
